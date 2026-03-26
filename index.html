@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verde Viva | Cursos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="icons">
+            <span><img src="img/first.png" alt=""></span>
+            <span><img src="img/segunda.png" alt=""></span>
+            <a href="pages/lembretes.html"><span><img src="img/terceira.png" alt=""></span></a>
+            <span><img src="img/ultima.png" alt=""></span>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Pesquise">
+        </div>
+
+        <div class="login">
+            <span><img src="img/sair.png" alt=""></span>
+            <span><img src="img/logo.png" alt=""></span>
+        </div>
+
+
+    </header>
+
+
+    <h1 class="titulo">Cursos</h1>
+
+
+    <section class="cursos" id="listaCursos">
+
+        <div class="card">
+
+            <div class="texto">
+
+                <h2>Broto Inicial</h2>
+
+                <p>
+                    Guia de primeiros socorros para quem está começando no mundo das plantas.
+                    Aprenda a escolher espécies ideais e regar corretamente.
+                </p>
+
+                <button onclick="abrirCurso('Broto Inicial')">
+                    Saiba Mais
+                </button>
+
+            </div>
+
+            <img src="img/broto.png">
+
+        </div>
+
+
+
+        <div class="card">
+
+            <div class="texto">
+
+                <h2>Mestre do Paisagismo</h2>
+
+                <p>
+                    Curso avançado sobre composição visual, design de jardins e planejamento de paisagens.
+                </p>
+
+                <button onclick="abrirCurso('Mestre do Paisagismo')">
+                    Saiba Mais
+                </button>
+
+            </div>
+
+            <img src="img/mestre.png">
+
+        </div>
+
+
+
+        <div class="card">
+
+            <div class="texto">
+
+                <h2>Mãos na Terra</h2>
+
+                <p>
+                    Curso prático para iniciantes aprenderem cultivo, substrato e controle de pragas.
+                </p>
+
+                <button onclick="abrirCurso('Mãos na Terra')">
+                    Saiba Mais
+                </button>
+
+            </div>
+
+            <img src="img/maosnaterra.png">
+
+        </div>
+
+
+
+        <div class="card">
+
+            <div class="texto">
+
+                <h2>Horta Gourmet</h2>
+
+                <p>
+                    Cultive temperos e hortaliças em pequenos espaços de forma sustentável.
+                </p>
+
+                <button onclick="window.location.href='pages/curso.html'">
+                    Saiba Mais
+                </button>
+
+            </div>
+
+            <img src="img/horta.png">
+
+        </div>
+
+    </section>
+
+
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="fechar" onclick="fecharModal()">&times;</span>
+
+            <h2 id="tituloModal"></h2>
+
+            <p>
+                Este curso ensina técnicas completas de cultivo e cuidado com plantas.
+                Conteúdo profissional com aulas práticas e teóricas.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

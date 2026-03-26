@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #e7ecd3;
+}
+
+/* TOPO */
+
+.topbar {
+    background: #dde4bf;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 25px;
+    border-bottom: 1px solid #a7ad88;
+}
+
+.icons img{
+    width: 30px;
+    height: 30px;
+}
+
+.search {
+    flex: 1;
+    text-align: center;
+}
+
+.search input {
+    width: 320px;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #888;
+}
+
+.login img {
+    width: 30px;
+    height: 30px;
+}
+
+.page {
+    font-size: 14px;
+    padding: 5px 25px;
+}
+
+/* LAYOUT */
+
+.container {
+    display: flex;
+    padding: 30px;
+    gap: 50px;
+}
+
+.lembretes {
+    flex: 2;
+}
+
+.acoes {
+    flex: 1;
+    border-left: 2px solid #a5aa8c;
+    padding-left: 30px;
+}
+
+/* TITULOS */
+
+h1 {
+    font-size: 45px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+/* CARDS */
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    background: #f2f5e2;
+    border: 1px solid #a5aa8c;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.card p {
+    margin: 5px 0;
+}
+
+.data {
+    text-align: right;
+    font-size: 14px;
+}
+
+/* FORM */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #777;
+    font-family: inherit;
+}
+
+button img{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background: #f0f7e1;
+}
+
+.bloco {
+    margin-bottom: 30px;
+}

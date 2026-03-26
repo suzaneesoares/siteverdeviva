@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/lembrete.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="icons">
+            <span><img src="../img/first.png" alt=""></span>
+            <span><img src="../img/segunda.png" alt=""></span>
+            <a href="../index.html"><span><img src="../img/lembretes.png" alt=""></span></a>
+            <span><img src="../img/ultima.png" alt=""></span>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Pesquise">
+        </div>
+
+        <div class="login">
+            <span><img src="" alt=""></span>
+            <span><img src="../img/logo.png" alt=""></span>
+        </div>
+
+    </header>
+
+    <div class="page">
+    </div>
+
+    <div class="container">
+
+        <!-- COLUNA LEMBRETES -->
+
+        <section class="lembretes">
+
+            <h1>Meus Lembretes</h1>
+
+            <div id="listaLembretes"></div>
+
+        </section>
+
+
+        <!-- COLUNA AÇÕES -->
+
+        <section class="acoes">
+
+            <h2>Ações</h2>
+
+            <div class="bloco">
+
+                <h3>Adicione um lembrete:</h3>
+
+                <input id="nomeAdd" placeholder="Nome">
+                <input id="dataAdd" type="date">
+                <textarea id="descAdd" placeholder="Descrição"></textarea>
+
+                <button onclick="adicionar()"><img src="../img/adicionar.png" alt=""></button>
+
+            </div>
+
+
+            <div class="bloco">
+
+                <h3>Remova um lembrete:</h3>
+
+                <select id="removerSelect"></select>
+
+                <button onclick="remover()"><img src="../img/excluir.png" alt=""></button>
+
+            </div>
+
+
+            <div class="bloco">
+
+                <h3>Edite um lembrete:</h3>
+
+                <select id="editarSelect"></select>
+
+                <input id="novoNome" placeholder="Nome">
+                <textarea id="novaDesc" placeholder="Descrição"></textarea>
+
+                <button onclick="editar()"><img src="../img/editar.png" alt=""></button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../js/lembretes.js"></script>
+
+</body>
+
+</html>
